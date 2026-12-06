@@ -27,28 +27,30 @@ ANALYSIS_END_NS=500
 
 SYSTEMS=(
   "WT:WT_rw"
-  "R29Q:R29Q_rw"
-  "E56K:E56K_rw"
-  "K74N:K74N_rw"
-  "E105K:H2BE105K_rw"
-  "F70L:F70L_rw"
-  "E50K:E50K_rw"
-  "E73K:E73K_rw"
+  "R29Q:H2A_R29Q_rw"
+  "E56K:H2A_E56K_rw"
+  "K74N:H2A_K74N_rw"
+  "H2BE105K:H2B_E105K_rw"
+  "F70L:H2B_F70L_rw"
+  "E50K:H3_E50K_rw"
+  "E73K:H3_E73K_rw"
+  "E105K:H3_E105K_rw"
 )
 
 declare -A TOPO_MAP=(
   [WT_rw]="WT_rw.prmtop"
-  [R29Q_rw]="R29Q_rw.prmtop"
-  [E56K_rw]="E56K_rw.prmtop"
-  [K74N_rw]="K74N_rw.prmtop"
-  [H2BE105K_rw]="E105K_rw.prmtop"
-  [F70L_rw]="F70L_rw.prmtop"
-  [E50K_rw]="E50K_rw.prmtop"
-  [E73K_rw]="E73K_rw.prmtop"
+  [H2A_R29Q_rw]="R29Q_rw.prmtop"
+  [H2A_E56K_rw]="E56K_rw.prmtop"
+  [H2A_K74N_rw]="K74N_rw.prmtop"
+  [H2B_E105K_rw]="E105K_rw.prmtop"
+  [H2B_F70L_rw]="F70L_rw.prmtop"
+  [H3_E50K_rw]="E50K_rw.prmtop"
+  [H3_E73K_rw]="E73K_rw.prmtop"
+  [H3_E105K_rw]="E105K_rw.prmtop"
 )
 
 # Trajectory filename template: relative to BASE_DIR
-TRAJ_TEMPLATE="{run}/{sys}_{run}_500ns.nc"
+TRAJ_TEMPLATE="{run}/{traj_label}_rw_{run}_500ns.nc"
 
 declare -A EXCLUDE
 EXCLUDE[H2A_K74N_rw/run1]="260-304,432-469"
