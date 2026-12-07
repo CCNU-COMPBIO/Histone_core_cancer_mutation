@@ -1,10 +1,10 @@
-| Run on Fri May 22 20:29:27 2026
+| Run on Mon Dec  7 06:03:35 2026
 |
 |Input file:
 |--------------------------------------------------------------
 |Sample input file with decomposition analysis
 |&general
-|startframe=101, endframe=500, interval=1,
+|startframe=1, endframe=400, interval=1,
 |/
 |&gb
 |igb=5, 
@@ -24,15 +24,15 @@
 |
 |--------------------------------------------------------------
 |MMPBSA.py Version=14.0
-|Complex topology file:           /home/wang/3AFA_core_MD_1fs/WT_rw/mmgbsa/WT_rw_chainC_chainI_chainJ.prmtop
-|Receptor topology file:          /home/wang/3AFA_core_MD_1fs/WT_rw/mmgbsa/WT_rw_chainC.prmtop
-|Ligand topology file:            /home/wang/3AFA_core_MD_1fs/WT_rw/mmgbsa/WT_rw_chainI_chainJ.prmtop
-|Initial mdcrd(s):                /home/wang/3AFA_core_MD_1fs/WT_rw/mmgbsa/WT_rw_run2_500ns_1ns_chainC_chainI_chainJ.nc
+|Complex topology file:           /media/lenovo/84d4b1c4-8ee2-4c9e-a947-883a195fc5d0/rm_wat/mmgbsa/WT/WT_rw_chainC_chainI_chainJ.prmtop
+|Receptor topology file:          /media/lenovo/84d4b1c4-8ee2-4c9e-a947-883a195fc5d0/rm_wat/mmgbsa/WT/WT_rw_chainC.prmtop
+|Ligand topology file:            /media/lenovo/84d4b1c4-8ee2-4c9e-a947-883a195fc5d0/rm_wat/mmgbsa/WT/WT_rw_chainI_chainJ.prmtop
+|Initial mdcrd(s):                /media/lenovo/84d4b1c4-8ee2-4c9e-a947-883a195fc5d0/rm_wat/mmgbsa/WT/WT_rw_run2_500ns_1ns_chainC_chainI_chainJ.nc
 |
 |Receptor mask:                  ":1-105"
 |Ligand mask:                    ":106-397"
 |
-|Calculations performed using 301.0 complex frames.
+|Calculations performed using 400.0 complex frames.
 |
 |Generalized Born ESURF calculated using 'LCPO' surface areas
 |
@@ -45,57 +45,57 @@ GENERALIZED BORN:
 Complex:
 Energy Component            Average              Std. Dev.   Std. Err. of Mean
 -------------------------------------------------------------------------------
-VDWAALS                  -6074.9190               29.3008              1.6889
-EEL                     273480.1726              858.0206             49.4555
-EGB                    -310866.6645              844.0863             48.6523
-ESURF                      285.6557                0.9224              0.0532
+VDWAALS                  -6075.5018               30.0132              1.5007
+EEL                     273425.9142              856.1583             42.8079
+EGB                    -310810.7439              845.5331             42.2767
+ESURF                      285.5175                1.0136              0.0507
 
-G gas                   267405.2536              858.9449             49.5088
-G solv                 -310581.0088              843.9645             48.6453
+G gas                   267350.4124              857.9236             42.8962
+G solv                 -310525.2263              845.4088             42.2704
 
-TOTAL                   -43175.7552               65.7228              3.7882
+TOTAL                   -43174.8139               64.3846              3.2192
 
 
 Receptor:
 Energy Component            Average              Std. Dev.   Std. Err. of Mean
 -------------------------------------------------------------------------------
-VDWAALS                   -650.0844               10.6116              0.6116
-EEL                      -5152.8372               83.8384              4.8324
-EGB                      -2680.8734               75.6456              4.3601
-ESURF                       45.7482                0.6744              0.0389
+VDWAALS                   -651.0414               11.2511              0.5626
+EEL                      -5147.9906               81.7223              4.0861
+EGB                      -2683.7803               73.5185              3.6759
+ESURF                       45.5867                0.7853              0.0393
 
-G gas                    -5802.9216               82.3018              4.7438
-G solv                   -2635.1252               75.5304              4.3535
+G gas                    -5799.0320               80.2856              4.0143
+G solv                   -2638.1936               73.4274              3.6714
 
-TOTAL                    -8438.0467               31.6221              1.8227
+TOTAL                    -8437.2256               31.3725              1.5686
 
 
 Ligand:
 Energy Component            Average              Std. Dev.   Std. Err. of Mean
 -------------------------------------------------------------------------------
-VDWAALS                  -5332.0645               27.3656              1.5773
-EEL                     300598.6122              879.6808             50.7040
-EGB                    -330174.1240              866.4665             49.9423
-ESURF                      248.6462                0.6272              0.0361
+VDWAALS                  -5331.8570               27.7314              1.3866
+EEL                     300520.8895              898.5836             44.9292
+EGB                    -330099.2722              885.9639             44.2982
+ESURF                      248.5974                0.6277              0.0314
 
-G gas                   295266.5477              879.1814             50.6752
-G solv                 -329925.4778              866.5053             49.9445
+G gas                   295189.0324              898.8135             44.9407
+G solv                 -329850.6748              885.9689             44.2984
 
-TOTAL                   -34658.9301               54.0577              3.1158
+TOTAL                   -34661.6423               54.0499              2.7025
 
 
 Differences (Complex - Receptor - Ligand):
 Energy Component            Average              Std. Dev.   Std. Err. of Mean
 -------------------------------------------------------------------------------
-VDWAALS                    -92.7701                6.2510              0.3603
-EEL                     -21965.6024              187.7003             10.8189
-EGB                      21988.3329              183.4921             10.5763
-ESURF                       -8.7387                0.4970              0.0286
+VDWAALS                    -92.6034                6.1178              0.3059
+EEL                     -21946.9847              193.0890              9.6544
+EGB                      21972.3086              188.1543              9.4077
+ESURF                       -8.6666                0.5078              0.0254
 
-DELTA G gas             -22058.3725              188.6554             10.8739
-DELTA G solv             21979.5942              183.2701             10.5635
+DELTA G gas             -22039.5880              194.1156              9.7058
+DELTA G solv             21963.6420              187.9143              9.3957
 
-DELTA TOTAL                -78.7783               15.2051              0.8764
+DELTA TOTAL                -75.9460               15.5996              0.7800
 
 
 -------------------------------------------------------------------------------
